@@ -1,0 +1,6 @@
+{
+  "name": "InsureClaim Vision",
+  "description": "Motor claims damage assessment, repair cost estimation, fraud screening with SHAP explanations, and human-in-the-loop adjuster decision platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
